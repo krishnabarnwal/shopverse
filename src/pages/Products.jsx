@@ -5,6 +5,7 @@ import { SlidersHorizontal, X, ChevronDown, Search, LayoutGrid, List } from "luc
 import { useSearchParams } from "react-router-dom";
 import { products, CATEGORIES } from "../data/products";
 import ProductCard from "../components/ProductCard";
+import bannerImg from '../assets/Hero Banners/download.jpg';
 
 const SORT_OPTIONS = [
   { value: "default", label: "Default" },
@@ -113,8 +114,7 @@ export default function Products() {
       {/* Hero banner */}
       <div className="relative bg-white border-b border-slate-100 overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1600&q=80"
-          alt="Products banner"
+          src={bannerImg}
           className="w-full h-48 object-cover object-center opacity-20"
         />
         <div className="absolute inset-0 flex items-center">
